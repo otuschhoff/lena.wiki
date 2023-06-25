@@ -22,3 +22,5 @@
 # Foot pump galley
 
 # Foot pump head
+
+# Petroleum lamp
