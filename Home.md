@@ -2,8 +2,8 @@ Welcome to Lena
 
 [Being abord](Being-abord)
 
-Rigg
+[Rigg](Rigg)
 
-Electric
+[Electric](Electric)
 
-Devices
+[Devices](Devices)
