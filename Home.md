@@ -1,9 +1,9 @@
 Welcome to Lena
 
-# Being abord
+[Being abord](https://github.com/otuschhoff/lena/wiki/Being-abord)
 
-# Rigg
+Rigg
 
-# Electric
+Electric
 
-# Devices
+Devices
