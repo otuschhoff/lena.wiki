@@ -1,6 +1,6 @@
 Welcome to Lena
 
-[Being abord](https://github.com/otuschhoff/lena/wiki/Being-abord)
+[Being abord](Being-abord)
 
 Rigg
 
