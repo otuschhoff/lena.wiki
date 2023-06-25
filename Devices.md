@@ -7,6 +7,8 @@
 
 # Lowrance Elite-4x
 
+# Electrical panel
+
 # Victron BMS
 
 # Victron SmartShunt
